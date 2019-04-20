@@ -47,26 +47,58 @@
 
 **Output**:
 
-Register page:
+**Register page:**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/register%20page.png)
 
-Login Page:
+**Login Page**:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/login%20page.png)
 
-Home page:
+**Home page**:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/home%20page.png)
 
-Models page:
+**Models page**:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/models%20page.png)
 
-My Models page:
+**My Models page**:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/mymodels%20page.png)
 
-View page:
+**View page**:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/View%20page.png)
 
-Profile page:
+**Profile page**:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/Profile%20page.png)
+
+**Contributions**:
+
+**Rahul Dhamerla**:
+
+•	Profile Component
+
+•	Contributed in View component.
+
+•	Documentation.
+
+**Teja Devarapalli**:
+
+•	Overall Backend connectivity
+
+•	Modified Upload functionality
+
+•	Deletion of a model.
+
+**GopiChand**:
+
+•	Modified the user details storage in MongoDB
+
+•	Like and search feature
+
+**Vasu Madala**:
+
+•	Models and My Models component
+
+•	Contributed in View component
+
+
 
 
 
