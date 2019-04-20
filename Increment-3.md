@@ -21,7 +21,7 @@
 
 **Requirement**s:
 
-•	Angular 7
+•	Angular 7, Mongo DB, NodeJS, Express JS 
 
 •	HTML5, CSS3
 
@@ -37,11 +37,13 @@
 
 •	My Models
 
-•	View
+•	View model
 
 •	Like model
 
 •	Deleting the model
+
+•	Searching the models
 
 **Output**:
 
