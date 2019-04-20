@@ -92,11 +92,15 @@
 
 •	Like and search feature
 
+•	Stored uploaded models details in Mongo DB
+
 **Vasu Madala**:
 
 •	Models and My Models component
 
 •	Contributed in View component
+
+•	Search feature
 
 
 
