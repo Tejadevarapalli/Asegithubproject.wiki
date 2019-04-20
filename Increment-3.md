@@ -76,7 +76,7 @@
 
 •	Contributed in View component.
 
-•	Documentation.
+•	Documentation report and WIKI.
 
 **Teja Devarapalli**:
 
