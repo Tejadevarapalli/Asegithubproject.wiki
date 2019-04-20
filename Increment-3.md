@@ -43,5 +43,28 @@
 
 •	Deleting the model
 
+**Output**:
+
+Register page:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/register%20page.png)
+
+Login Page:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/login%20page.png)
+
+Home page:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/home%20page.png)
+
+Models page:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/models%20page.png)
+
+My Models page:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/mymodels%20page.png)
+
+View page:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/View%20page.png)
+
+Profile page:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-3%20screenshots/Profile%20page.png)
+
 
 
