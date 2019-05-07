@@ -81,5 +81,32 @@ Issue-4:
 Issue-5:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/Issue-5.PNG)
 
+**Contributions:**
+
+**Rahul Dhamerla:**
+
+•	UI design of Profile component
+
+•	Heroku Deployment
+
+•	Documentation.
+
+**Teja Devarapalli:**
+
+•	Downloading the models
+
+•	Contributed in the comment feature.
+
+**Gopi Chand Bodepudi:**
+
+•	UI design of Home component.
+
+**Vasudev Madala:**
+
+•	Contributed in Comment feature implementation.
+
+•	UI design of View component.
+
+
 
 
