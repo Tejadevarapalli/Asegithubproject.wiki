@@ -40,27 +40,46 @@
 
 **Output:**
 
-Register:
+**Register:**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/register.PNG)
 
-Login:
+**Login:**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/login.PNG)
 
-Home:
+**Home:**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/home.PNG)
 
-Profile:
+**Profile:**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/profile.PNG)
 
-Models:
+**Models:**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/models.PNG)
 
-MyModels:
+**MyModels:**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/mymodels.PNG)
 
-View:
+**View:**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/view.PNG)
 
-Upload:
+**Upload:**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/upload.PNG)
+
+**Issues:**
+
+**Issue-1:**
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/Issue-1.PNG)
+
+Issue-2:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/Issue-2.PNG)
+
+Issue-3:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/Issue-3.PNG)
+
+Issue-4:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/Issue-4.PNG)
+
+Issue-5:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/Issue-5.PNG)
+
+
 
