@@ -93,9 +93,11 @@ Issue-5:
 
 **Teja Devarapalli:**
 
-•	Downloading the models
+•	Download features.
 
 •	Contributed in the comment feature.
+
+•	Backend changes
 
 **Gopi Chand Bodepudi:**
 
