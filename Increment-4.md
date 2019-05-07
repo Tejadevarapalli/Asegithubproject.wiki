@@ -38,6 +38,29 @@
 
 •	UI/UX
 
+**Output:**
 
+Register:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/register.PNG)
 
+Login:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/login.PNG)
+
+Home:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/home.PNG)
+
+Profile:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/profile.PNG)
+
+Models:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/models.PNG)
+
+MyModels:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/mymodels.PNG)
+
+View:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/view.PNG)
+
+Upload:
+![](https://raw.githubusercontent.com/Tejadevarapalli/Asegithubproject/master/Increment-4%20screenshots/upload.PNG)
 
