@@ -24,15 +24,20 @@
 **Technologies/Applications:**
 •	Angular 7, Mongo DB, NodeJS, Express JS
 
-•	HTML5, CSS3
+•	HTML 5, CSS 3
 
 •	Bootstrap
 
-•	WebStorm
+•	Web Storm
 
 **Increment-4:**
+
 •	Download
+
 •	Comment
+
 •	UI/UX
+
+
 
 
